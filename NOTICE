@@ -1,0 +1,7 @@
+herdr-new-terminal
+Copyright 2026 Fabian-Robert Stöter
+
+Parts of mods/new-terminal/main.js (the space color and avatar rules, and the
+tab label rule) are adapted from the shipped `spaces`, `picker` and `tabs` mods
+of herdr-app (https://github.com/herdrdev/herdr-app), licensed under the
+Apache License, Version 2.0.
